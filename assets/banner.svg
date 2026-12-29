@@ -7,7 +7,7 @@
       <stop offset="100%" stop-color="#E0906B"/>
     </linearGradient>
   </defs>
-  <rect width="1600" height="420" fill="url(#g)"/>
+  <rect width="1600" height="360" fill="url(#g)"/>
   <path d="M0,290 C350,258 650,315 950,285 C1200,260 1400,300 1600,278 L1600,360 L0,360 Z" fill="#ffffff" opacity="0.14"/>
   <path d="M0,312 C400,282 700,330 1050,305 C1300,286 1450,315 1600,300 L1600,360 L0,360 Z" fill="#ffffff"/>
   <text x="800" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-style="italic" font-weight="700" fill="#ffffff">Hi, I&#8217;m Diya</text>
