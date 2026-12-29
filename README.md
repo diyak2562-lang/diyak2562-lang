@@ -61,7 +61,7 @@ A real-time emergency response platform with separate Citizen, Volunteer, Emerge
 
 ![Java](https://img.shields.io/badge/Java-7C3AED?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-### 🏆 [Codiz](https://github.com/diyak2562-lang/codiz-FI) — College Coding Competition Platform · [Live Demo](https://codiz-fi.vercel.app)
+### 🏆 [Codiz](https://github.com/diyak2562-lang/codiz-FI) — College Coding Competition Platform
 
 A full-stack platform for running college coding competitions: year-wise MCQ round, a coding round with Monaco Editor and multi-language execution (Python, C, C++, Java), timers, leaderboards, and an organizer Control Room with integrity monitoring.
 
