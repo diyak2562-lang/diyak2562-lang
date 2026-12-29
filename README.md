@@ -81,7 +81,7 @@ A full-stack platform for running college coding competitions: year-wise MCQ rou
 
 <div align="left">
 
-[![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diyak2562@gmail.com)
+[![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diiyy2007@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diya-k-891277421/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diyak2562-lang)
 [![Instagram](https://img.shields.io/badge/Instagram-C48B9A?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/la._diya/)
