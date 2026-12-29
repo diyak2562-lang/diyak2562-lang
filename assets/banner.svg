@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="Hi, I'm Diya — Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 1600 360" role="img" aria-label="Hi, I'm Diya — Full-Stack Developer">
   <defs>
     <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6E3448"/>
@@ -8,14 +8,12 @@
     </linearGradient>
   </defs>
   <rect width="1600" height="420" fill="url(#g)"/>
-  <path d="M0,335 C350,300 650,365 950,330 C1200,302 1400,350 1600,322 L1600,420 L0,420 Z" fill="#ffffff" opacity="0.14"/>
-  <path d="M0,365 C400,330 700,385 1050,355 C1300,334 1450,368 1600,350 L1600,420 L0,420 Z" fill="#ffffff"/>
+  <path d="M0,290 C350,258 650,315 950,285 C1200,260 1400,300 1600,278 L1600,360 L0,360 Z" fill="#ffffff" opacity="0.14"/>
+  <path d="M0,312 C400,282 700,330 1050,305 C1300,286 1450,315 1600,300 L1600,360 L0,360 Z" fill="#ffffff"/>
   <text x="800" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-style="italic" font-weight="700" fill="#ffffff">Hi, I&#8217;m Diya</text>
   <text x="800" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#ffffff">Full-Stack Developer &#8226; Web + AI</text>
   <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#6E3448">
     <rect x="560" y="222" width="480" height="44" rx="22" fill="#ffffff"/>
     <text x="800" y="251" text-anchor="middle">Creative &#183; Determined &#183; Curious</text>
   </g>
-  <rect x="740" y="286" width="120" height="3" rx="1.5" fill="#ffffff" opacity="0.75"/>
-  <text x="800" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#ffffff">&#8220;Design with empathy, build with care &#8212; one clean line at a time.&#8221;</text>
 </svg>

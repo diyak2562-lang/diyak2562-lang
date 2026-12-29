@@ -40,7 +40,6 @@ I enjoy taking an idea from a rough sketch in Figma to a working product: a thou
 ### AI & Data
 ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Embeddings](https://img.shields.io/badge/Embeddings-C48B9A?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Gemini APIs](https://img.shields.io/badge/Gemini%20APIs-B98997?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![OCR](https://img.shields.io/badge/OCR-E0906B?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ### Tools & Design
