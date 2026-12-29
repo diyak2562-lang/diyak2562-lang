@@ -1,30 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="380" viewBox="0 0 1600 380" role="img" aria-label="Hi, I'm Diya — Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="Hi, I'm Diya — Full-Stack Developer">
   <defs>
     <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4338CA"/>
-      <stop offset="35%" stop-color="#7C3AED"/>
-      <stop offset="68%" stop-color="#C026D3"/>
-      <stop offset="100%" stop-color="#EA580C"/>
-    </linearGradient>
-    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#EC4899"/>
+      <stop offset="0%" stop-color="#6E3448"/>
+      <stop offset="38%" stop-color="#B98997"/>
+      <stop offset="72%" stop-color="#D99A86"/>
+      <stop offset="100%" stop-color="#E0906B"/>
     </linearGradient>
   </defs>
-  <rect width="1600" height="380" fill="url(#g)"/>
-  <circle cx="1420" cy="40" r="180" fill="#ffffff" opacity="0.10"/>
-  <circle cx="1500" cy="120" r="110" fill="#ffffff" opacity="0.10"/>
-  <circle cx="120" cy="340" r="160" fill="#ffffff" opacity="0.08"/>
-  <circle cx="220" cy="60" r="60" fill="#ffffff" opacity="0.12"/>
-  <circle cx="1320" cy="260" r="45" fill="#FDBA74" opacity="0.35"/>
-  <circle cx="260" cy="120" r="22" fill="#FDBA74" opacity="0.45"/>
-  <circle cx="1390" cy="90" r="14" fill="#ffffff" opacity="0.55"/>
-  <path d="M0,300 C300,250 500,340 800,300 C1100,260 1300,330 1600,285 L1600,380 L0,380 Z" fill="#ffffff" opacity="0.16"/>
-  <path d="M0,330 C350,290 600,360 900,325 C1200,290 1400,350 1600,320 L1600,380 L0,380 Z" fill="#ffffff"/>
-  <text x="800" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="800" fill="#ffffff">Hi, I&#8217;m Diya</text>
-  <text x="800" y="208" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" fill="#ffffff">Full-Stack Developer &#8226; Web + AI</text>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#4338CA">
-    <rect x="565" y="238" width="470" height="42" rx="21" fill="#ffffff"/>
-    <text x="800" y="266" text-anchor="middle">Creative &#183; Determined &#183; Curious</text>
+  <rect width="1600" height="420" fill="url(#g)"/>
+  <path d="M0,335 C350,300 650,365 950,330 C1200,302 1400,350 1600,322 L1600,420 L0,420 Z" fill="#ffffff" opacity="0.14"/>
+  <path d="M0,365 C400,330 700,385 1050,355 C1300,334 1450,368 1600,350 L1600,420 L0,420 Z" fill="#ffffff"/>
+  <text x="800" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-style="italic" font-weight="700" fill="#ffffff">Hi, I&#8217;m Diya</text>
+  <text x="800" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="600" fill="#ffffff">Full-Stack Developer &#8226; Web + AI</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#6E3448">
+    <rect x="560" y="222" width="480" height="44" rx="22" fill="#ffffff"/>
+    <text x="800" y="251" text-anchor="middle">Creative &#183; Determined &#183; Curious</text>
   </g>
+  <rect x="740" y="286" width="120" height="3" rx="1.5" fill="#ffffff" opacity="0.75"/>
+  <text x="800" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#ffffff">&#8220;Design with empathy, build with care &#8212; one clean line at a time.&#8221;</text>
 </svg>

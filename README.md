@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Hi, I'm Diya — Full-Stack Developer • Creative · Determined · Curious" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=7C3AED&center=true&vCenter=true&width=720&height=45&lines=Full-Stack+Developer;Building+Web+%2B+AI+Applications;React+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+RAG)](https://github.com/diyak2562-lang)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=9B5A6E&center=true&vCenter=true&width=720&height=45&lines=Full-Stack+Developer;Building+Web+%2B+AI+Applications;React+%C2%B7+Spring+Boot+%C2%B7+FastAPI+%C2%B7+RAG)](https://github.com/diyak2562-lang)
 
 </div>
 
@@ -39,9 +39,9 @@ I enjoy taking an idea from a rough sketch in Figma to a working product: a thou
 
 ### AI & Data
 ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Embeddings](https://img.shields.io/badge/Embeddings-C026D3?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Gemini APIs](https://img.shields.io/badge/Gemini%20APIs-9333EA?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OCR](https://img.shields.io/badge/OCR-EA580C?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Embeddings](https://img.shields.io/badge/Embeddings-C48B9A?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Gemini APIs](https://img.shields.io/badge/Gemini%20APIs-B98997?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-E0906B?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ### Tools & Design
 [![My Skills](https://skillicons.dev/icons?i=git,github,vscode,figma&perline=10)](https://skillicons.dev)
@@ -54,7 +54,7 @@ I enjoy taking an idea from a rough sketch in Figma to a working product: a thou
 
 Upload any PDF (even scanned or damaged files) and ask questions by typing or speaking. Answers are grounded only in your document with page citations, plus summaries, flashcards, quizzes and exams.
 
-![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-C026D3?style=flat-square) ![OCR](https://img.shields.io/badge/OCR-EA580C?style=flat-square)
+![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-C48B9A?style=flat-square) ![OCR](https://img.shields.io/badge/OCR-E0906B?style=flat-square)
 
 ### 🚨 [RescueNet](https://github.com/diyak2562-lang/rescueNet) — Disaster Management Platform
 
@@ -84,7 +84,7 @@ A full-stack platform for running college coding competitions: year-wise MCQ rou
 
 [![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diyak2562@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diyak2562-lang)
-[![Portfolio](https://img.shields.io/badge/Portfolio-C026D3?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/diyak2562-lang/diyak2562-lang.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C48B9A?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/diyak2562-lang/diyak2562-lang.github.io)
 
 </div>
 
@@ -94,7 +94,7 @@ A full-stack platform for running college coding competitions: year-wise MCQ rou
 
 *When I'm not coding, I'm usually sketching ideas, learning something new, or helping a teammate debug — friendly, hardworking, and always curious.*
 
-![Profile Views](https://komarev.com/ghpvc/?username=diyak2562-lang&label=Profile%20views&color=7C3AED&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=diyak2562-lang&label=Profile%20views&color=9B5A6E&style=flat-square)
 
 <sub>Thanks for stopping by — feel free to explore my repos or reach out to collaborate.</sub>
 
